@@ -165,7 +165,7 @@ The general transformed form is $\displaystyle{f\left(x\right) = A\cdot\text{tri
 
 | Parameter | Effect |
 |:--|:--|
-| $\left\|A\right\|$ | **Amplitude** — vertical stretch factor; range becomes $\left[k - \left\|A\right\|,~ k + \left\|A\right\|\right]$ |
+| $\left\|A\right\|$ | **Amplitude** — vertical stretch factor; range becomes $\left[~k - \left|A\right|,~ k + \left|A\right|~\right]$ |
 | $A < 0$ | Reflection over the midline |
 | $h$ | **Phase shift** — horizontal shift ($h > 0$ shifts right) |
 | $k$ | **Vertical shift** — midline moves to $y = k$ |

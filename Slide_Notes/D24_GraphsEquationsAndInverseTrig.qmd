@@ -90,7 +90,7 @@ p_sin <- ggplot() +
   scale_x_continuous(breaks = c(-3*pi, -2*pi, -pi, 0, pi, 2*pi, 3*pi),
                      labels = c("-3π", "-2π", "-π", "0", "π", "2π", "3π")) +
   coord_cartesian(ylim = c(-2, 2)) +
-  labs(title = "f(x) = sin(x)") +
+  labs(title = "f(θ) = sin(θ)") +
   theme(axis.line = element_blank(), axis.title = element_blank())
 
 p_cos <- ggplot() +
@@ -100,7 +100,7 @@ p_cos <- ggplot() +
   scale_x_continuous(breaks = c(-3*pi, -2*pi, -pi, 0, pi, 2*pi, 3*pi),
                      labels = c("-3π", "-2π", "-π", "0", "π", "2π", "3π")) +
   coord_cartesian(ylim = c(-2, 2)) +
-  labs(title = "g(x) = cos(x)") +
+  labs(title = "g(θ) = cos(θ)") +
   theme(axis.line = element_blank(), axis.title = element_blank())
 
 tan_data <- do.call(rbind, lapply(tan_centers, function(c) {
@@ -117,7 +117,7 @@ p_tan <- ggplot() +
   scale_x_continuous(breaks = c(-3*pi, -2*pi, -pi, 0, pi, 2*pi, 3*pi),
                      labels = c("-3π", "-2π", "-π", "0", "π", "2π", "3π")) +
   coord_cartesian(ylim = c(-4, 4)) +
-  labs(title = "h(x) = tan(x)") +
+  labs(title = "h(θ) = tan(θ)") +
   theme(axis.line = element_blank(), axis.title = element_blank())
 
 p_sin + p_cos + p_tan
@@ -145,9 +145,9 @@ p_sin + p_cos + p_tan
 
 :::
 
-+ Domain: all $x \neq \frac{\pi}{2} + \pi k$ for any integer $k$.
++ Domain: all $\theta \neq \frac{\pi}{2} + \pi k$ for any integer $k$.
 + Period: $\pi$ (half that of sine and cosine).
-+ Vertical asymptotes at $x = \frac{\pi}{2} + \pi k$.
++ Vertical asymptotes at $\theta = \frac{\pi}{2} + \pi k$.
 
 </div>
 
@@ -157,7 +157,7 @@ p_sin + p_cos + p_tan
 
 :::{.fragment}
 
-The general transformed form is $\displaystyle{f\left(x\right) = A\cdot\text{trig}\!\left(b\left(x - h\right)\right) + k}$, where:
+The general transformed form is $\displaystyle{f\left(\theta\right) = A\cdot\text{trig}\!\left(b\left(\theta - h\right)\right) + k}$, where:
 
 :::
 
@@ -180,7 +180,7 @@ The general transformed form is $\displaystyle{f\left(x\right) = A\cdot\text{tri
 :::{.callout-note}
 ## Always Factor First
 
-If the argument isn't already in the form $b\left(x - h\right)$, factor out $b$ before reading off the phase shift. For example, $\sin\!\left(\frac{1}{2}x - 3\right) = \sin\!\left(\frac{1}{2}\left(x - 6\right)\right)$, so the phase shift is $6$, not $3$.
+If the argument isn't already in the form $b\left(\theta - h\right)$, factor out $b$ before reading off the phase shift. For example, $\sin\!\left(\frac{1}{2}\theta - 3\right) = \sin\!\left(\frac{1}{2}\left(\theta - 6\right)\right)$, so the phase shift is $6$, not $3$.
 
 :::
 
@@ -192,7 +192,7 @@ If the argument isn't already in the form $b\left(x - h\right)$, factor out $b$ 
 
 :::{.fragment}
 
-**Example 1:** For $f\left(x\right) = -3\sin\!\left(\frac{1}{2}x - 3\right) + 2$, identify the amplitude, period, phase shift, and vertical shift. Sketch the graph.
+**Example 1:** For $f\left(\theta\right) = -3\sin\!\left(\frac{1}{2}\theta - 3\right) + 2$, identify the amplitude, period, phase shift, and vertical shift. Sketch the graph.
 
 :::
 
@@ -204,7 +204,7 @@ If the argument isn't already in the form $b\left(x - h\right)$, factor out $b$ 
 
 :::{.fragment}
 
-\begin{align} f\left(x\right) &= -3\sin\!\left(\frac{1}{2}x - 3\right) + 2
+\begin{align} f\left(\theta\right) &= -3\sin\!\left(\frac{1}{2}\theta - 3\right) + 2
 \end{align}
 
 :::
@@ -215,12 +215,12 @@ If the argument isn't already in the form $b\left(x - h\right)$, factor out $b$ 
 
 <div style="font-size:16pt">
 
-**Example 1:** For $f\left(x\right) = -3\sin\!\left(\frac{1}{2}x - 3\right) + 2$, identify the amplitude, period, phase shift, and vertical shift. Sketch the graph.
+**Example 1:** For $f\left(\theta\right) = -3\sin\!\left(\frac{1}{2}\theta - 3\right) + 2$, identify the amplitude, period, phase shift, and vertical shift. Sketch the graph.
 
 *Solution.* Factor out $b = \frac{1}{2}$ from the argument first.
 
-\begin{align} f\left(x\right) &= -3\sin\!\left(\frac{1}{2}x - 3\right) + 2\\
-&= -3\sin\!\left(\frac{1}{2}\left(x - 6\right)\right) + 2
+\begin{align} f\left(\theta\right) &= -3\sin\!\left(\frac{1}{2}\theta - 3\right) + 2\\
+&= -3\sin\!\left(\frac{1}{2}\left(\theta - 6\right)\right) + 2
 \end{align}
 
 </div>
@@ -229,12 +229,12 @@ If the argument isn't already in the form $b\left(x - h\right)$, factor out $b$ 
 
 <div style="font-size:16pt">
 
-**Example 1:** For $f\left(x\right) = -3\sin\!\left(\frac{1}{2}x - 3\right) + 2$, identify the amplitude, period, phase shift, and vertical shift. Sketch the graph.
+**Example 1:** For $f\left(\theta\right) = -3\sin\!\left(\frac{1}{2}\theta - 3\right) + 2$, identify the amplitude, period, phase shift, and vertical shift. Sketch the graph.
 
 *Solution.* Factor out $b = \frac{1}{2}$ from the argument first.
 
-\begin{align} f\left(x\right) &= -3\sin\!\left(\frac{1}{2}x - 3\right) + 2\\
-&= -3\sin\!\left(\frac{1}{2}\left(x - 6\right)\right) + 2
+\begin{align} f\left(\theta\right) &= -3\sin\!\left(\frac{1}{2}\theta - 3\right) + 2\\
+&= -3\sin\!\left(\frac{1}{2}\left(\theta - 6\right)\right) + 2
 \end{align}
 
 Now we can read off the parameters directly.
@@ -585,7 +585,7 @@ ggplot() +
 
 <div style="font-size:17pt">
 
-**Try It! 1:** For $\displaystyle{f\left(x\right) = 5\sin\!\left(2x + 4\right) - \frac{1}{2}}$, identify the amplitude, period, phase shift, and vertical shift.
+**Try It! 1:** For $\displaystyle{f\left(\theta\right) = 5\sin\!\left(2\theta + 4\right) - \frac{1}{2}}$, identify the amplitude, period, phase shift, and vertical shift.
 
 *Remember:* Factor out $b$ from the argument before reading off the phase shift.
 
@@ -595,7 +595,7 @@ ggplot() +
 <br/>
 <br/>
 
-**Try It! 2:** A wave function of the form $f\left(x\right) = A\cos\!\left(b\left(x - h\right)\right) + k$ has:
+**Try It! 2:** A wave function of the form $f\left(\theta\right) = A\cos\!\left(b\left(\theta - h\right)\right) + k$ has:
 
 :::{.nonincremental}
 
@@ -756,9 +756,9 @@ p_sine + p_cosine + p_tangent
 
 | Function | Restricted domain | Inverse | Permissible Inputs | Output range |
 |:--|:--|:--|:--|:--|
-| $\sin\!\left(x\right)$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ | $\arcsin\!\left(x\right)$ | $\left[-1, 1\right]$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ |
-| $\cos\!\left(x\right)$ | $\left[0, \pi\right]$ | $\arccos\!\left(x\right)$ | $\left[-1, 1\right]$ | $\left[0, \pi\right]$ |
-| $\tan\!\left(x\right)$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ | $\arctan\!\left(x\right)$ | $\left(-\infty, \infty\right)$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ |
+| $\sin\!\left(\theta\right)$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ | $\arcsin\!\left(x\right)$ | $\left[-1, 1\right]$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ |
+| $\cos\!\left(\theta\right)$ | $\left[0, \pi\right]$ | $\arccos\!\left(x\right)$ | $\left[-1, 1\right]$ | $\left[0, \pi\right]$ |
+| $\tan\!\left(\theta\right)$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ | $\arctan\!\left(x\right)$ | $\left(-\infty, \infty\right)$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ |
 
 :::
 
@@ -928,7 +928,7 @@ Unless the problem restricts the domain, trigonometric equations have infinitely
 
 :::{.fragment}
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\theta\right) + \sqrt{3} = 0$.
 
 :::
 
@@ -940,7 +940,7 @@ Unless the problem restricts the domain, trigonometric equations have infinitely
 
 :::{.fragment}
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0
+\begin{align} 2\sin\!\left(2\theta\right) + \sqrt{3} &= 0
 \end{align}
 
 :::
@@ -951,12 +951,12 @@ Unless the problem restricts the domain, trigonometric equations have infinitely
 
 <div style="font-size:16pt">
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\right) + \sqrt{3} = 0$.
 
 *Solution.* Isolate the trigonometric function first.
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0\\
-\implies 2\sin\!\left(2x\right) &= -\sqrt{3}
+\begin{align} 2\sin\!\left(2\right) + \sqrt{3} &= 0\\
+\implies 2\sin\!\left(2\right) &= -\sqrt{3}
 \end{align}
 
 </div>
@@ -965,13 +965,13 @@ Unless the problem restricts the domain, trigonometric equations have infinitely
 
 <div style="font-size:16pt">
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\right) + \sqrt{3} = 0$.
 
 *Solution.* Isolate the trigonometric function first.
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0\\
-\implies 2\sin\!\left(2x\right) &= -\sqrt{3}\\
-\implies \sin\!\left(2x\right) &= \frac{-\sqrt{3}}{2}
+\begin{align} 2\sin\!\left(2\right) + \sqrt{3} &= 0\\
+\implies 2\sin\!\left(2\right) &= -\sqrt{3}\\
+\implies \sin\!\left(2\right) &= \frac{-\sqrt{3}}{2}
 \end{align}
 
 </div>
@@ -980,13 +980,13 @@ Unless the problem restricts the domain, trigonometric equations have infinitely
 
 <div style="font-size:16pt">
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\right) + \sqrt{3} = 0$.
 
 *Solution.* Isolate the trigonometric function first. Then apply the appropriate inverse trigonometric function to "*unlock*" the variable expression.
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0\\
-\implies 2\sin\!\left(2x\right) &= -\sqrt{3}\\
-\implies \sin\!\left(2x\right) &= \frac{-\sqrt{3}}{2}
+\begin{align} 2\sin\!\left(2\right) + \sqrt{3} &= 0\\
+\implies 2\sin\!\left(2\right) &= -\sqrt{3}\\
+\implies \sin\!\left(2\right) &= \frac{-\sqrt{3}}{2}
 \end{align}
 
 </div>
@@ -995,14 +995,14 @@ Unless the problem restricts the domain, trigonometric equations have infinitely
 
 <div style="font-size:16pt">
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\right) + \sqrt{3} = 0$.
 
 *Solution.* Isolate the trigonometric function first. Then apply the appropriate inverse trigonometric function to "*unlock*" the variable expression.
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0\\
-\implies 2\sin\!\left(2x\right) &= -\sqrt{3}\\
-\implies \sin\!\left(2x\right) &= \frac{-\sqrt{3}}{2}\\
-\implies \arcsin\left(\sin\left(2x\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)
+\begin{align} 2\sin\!\left(2\right) + \sqrt{3} &= 0\\
+\implies 2\sin\!\left(2\right) &= -\sqrt{3}\\
+\implies \sin\!\left(2\right) &= \frac{-\sqrt{3}}{2}\\
+\implies \arcsin\left(\sin\left(2\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)
 \end{align}
 
 </div>
@@ -1011,15 +1011,15 @@ Unless the problem restricts the domain, trigonometric equations have infinitely
 
 <div style="font-size:16pt">
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\right) + \sqrt{3} = 0$.
 
 *Solution.* Isolate the trigonometric function first. Then apply the appropriate inverse trigonometric function to "*unlock*" the variable expression.
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0\\
-\implies 2\sin\!\left(2x\right) &= -\sqrt{3}\\
-\implies \sin\!\left(2x\right) &= \frac{-\sqrt{3}}{2}\\
-\implies \arcsin\left(\sin\left(2x\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)\\
-\implies 2x &= \arcsin\left(\frac{-\sqrt{3}}{2}\right) + 2\pi k
+\begin{align} 2\sin\!\left(2\right) + \sqrt{3} &= 0\\
+\implies 2\sin\!\left(2\right) &= -\sqrt{3}\\
+\implies \sin\!\left(2\right) &= \frac{-\sqrt{3}}{2}\\
+\implies \arcsin\left(\sin\left(2\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)\\
+\implies 2 &= \arcsin\left(\frac{-\sqrt{3}}{2}\right) + 2\pi k
 \end{align}
 
 </div>
@@ -1028,15 +1028,15 @@ Unless the problem restricts the domain, trigonometric equations have infinitely
 
 <div style="font-size:16pt">
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\theta\right) + \sqrt{3} = 0$.
 
 *Solution.* Isolate the trigonometric function first. Then apply the appropriate inverse trigonometric function to "*unlock*" the variable expression.
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0\\
-\implies 2\sin\!\left(2x\right) &= -\sqrt{3}\\
-\implies \sin\!\left(2x\right) &= \frac{-\sqrt{3}}{2}\\
-\implies \arcsin\left(\sin\left(2x\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)\\
-\implies 2x &= \arcsin\left(\frac{-\sqrt{3}}{2}\right) + 2\pi k
+\begin{align} 2\sin\!\left(2\theta\right) + \sqrt{3} &= 0\\
+\implies 2\sin\!\left(2\theta\right) &= -\sqrt{3}\\
+\implies \sin\!\left(2\theta\right) &= \frac{-\sqrt{3}}{2}\\
+\implies \arcsin\left(\sin\left(2\theta\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)\\
+\implies 2\theta &= \arcsin\left(\frac{-\sqrt{3}}{2}\right) + 2\pi k
 \end{align}
 
 Now evaluate $\displaystyle{\arcsin\left(\frac{-\sqrt{3}}{2}\right)}$ by finding all angles $\theta$ where $\displaystyle{\sin\left(\theta\right) = \frac{-\sqrt{3}}{2}}$. 
@@ -1065,16 +1065,16 @@ The angle in QIII is $\displaystyle{\frac{-2\pi}{3}}$
 
 <div style="font-size:16pt">
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\theta\right) + \sqrt{3} = 0$.
 
 *Solution.* Isolate the trigonometric function first. Then apply the appropriate inverse trigonometric function to "*unlock*" the variable expression.
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0\\
-\implies 2\sin\!\left(2x\right) &= -\sqrt{3}\\
-\implies \sin\!\left(2x\right) &= \frac{-\sqrt{3}}{2}\\
-\implies \arcsin\left(\sin\left(2x\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)\\
-\implies 2x &= \arcsin\left(\frac{-\sqrt{3}}{2}\right) + 2\pi k\\
-\implies 2x = \frac{-2\pi}{3} + 2\pi k &\text{ or } 2x = \frac{-\pi}{3} + 2\pi k
+\begin{align} 2\sin\!\left(2\theta\right) + \sqrt{3} &= 0\\
+\implies 2\sin\!\left(2\theta\right) &= -\sqrt{3}\\
+\implies \sin\!\left(2\theta\right) &= \frac{-\sqrt{3}}{2}\\
+\implies \arcsin\left(\sin\left(2\theta\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)\\
+\implies 2\theta &= \arcsin\left(\frac{-\sqrt{3}}{2}\right) + 2\pi k\\
+\implies 2\theta = \frac{-2\pi}{3} + 2\pi k &\text{ or } 2\theta = \frac{-\pi}{3} + 2\pi k
 \end{align}
 
 </div>
@@ -1083,17 +1083,17 @@ The angle in QIII is $\displaystyle{\frac{-2\pi}{3}}$
 
 <div style="font-size:16pt">
 
-**Example 3:** Solve $2\sin\!\left(2x\right) + \sqrt{3} = 0$.
+**Example 3:** Solve $2\sin\!\left(2\theta\right) + \sqrt{3} = 0$.
 
 *Solution.* Isolate the trigonometric function first. Then apply the appropriate inverse trigonometric function to "*unlock*" the variable expression.
 
-\begin{align} 2\sin\!\left(2x\right) + \sqrt{3} &= 0\\
-\implies 2\sin\!\left(2x\right) &= -\sqrt{3}\\
-\implies \sin\!\left(2x\right) &= \frac{-\sqrt{3}}{2}\\
-\implies \arcsin\left(\sin\left(2x\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)\\
-\implies 2x &= \arcsin\left(\frac{-\sqrt{3}}{2}\right) + 2\pi k\\
-\implies 2x = \frac{-2\pi}{3} + 2\pi k &\text{ or } 2x = \frac{-\pi}{3} + 2\pi k\\
-\implies \boxed{~x = \frac{-\pi}{3} + \pi k~} &\text{ or } \boxed{~x = \frac{-\pi}{6} + \pi k~} \text{    for any integer $k$}
+\begin{align} 2\sin\!\left(2\theta\right) + \sqrt{3} &= 0\\
+\implies 2\sin\!\left(2\theta\right) &= -\sqrt{3}\\
+\implies \sin\!\left(2\theta\right) &= \frac{-\sqrt{3}}{2}\\
+\implies \arcsin\left(\sin\left(2\theta\right)\right) &= \arcsin\left(\frac{-\sqrt{3}}{2}\right)\\
+\implies 2\theta &= \arcsin\left(\frac{-\sqrt{3}}{2}\right) + 2\pi k\\
+\implies 2\theta = \frac{-2\pi}{3} + 2\pi k &\text{ or } 2\theta = \frac{-\pi}{3} + 2\pi k\\
+\implies \boxed{~\theta = \frac{-\pi}{3} + \pi k~} &\text{ or } \boxed{~\theta = \frac{-\pi}{6} + \pi k~} \text{    for any integer $k$}
 \end{align}
 
 </div>
@@ -1107,7 +1107,7 @@ The angle in QIII is $\displaystyle{\frac{-2\pi}{3}}$
 <br/>
 <br/>
 
-$\left(a\right)~\displaystyle{2\cos\!\left(5x - 4\right) - \sqrt{3} = 0}$
+$\left(a\right)~\displaystyle{2\cos\!\left(5\theta - 4\right) - \sqrt{3} = 0}$
 
 <br/>
 <br/>
@@ -1115,7 +1115,7 @@ $\left(a\right)~\displaystyle{2\cos\!\left(5x - 4\right) - \sqrt{3} = 0}$
 <br/>
 <br/>
 
-$\left(b\right)~\displaystyle{\tan\!\left(x - 3\right) + \sqrt{3} = 0}$
+$\left(b\right)~\displaystyle{\tan\!\left(\theta - 3\right) + \sqrt{3} = 0}$
 
 </div>
 
@@ -1143,11 +1143,11 @@ Navigate to [our MAT142 Exit Ticket Form](https://docs.google.com/forms/d/e/1FAI
 
 <div style="font-size:17pt">
 
-**Task:** Consider $f\left(x\right) = 2\sin\!\left(3x + \pi\right) - 1$.
+**Task:** Consider $f\left(\theta\right) = 2\sin\!\left(3\theta + \pi\right) - 1$.
 
 $\left(a\right)$ Identify the amplitude, period, phase shift, and vertical shift.
 
-$\left(b\right)$ Solve $f\left(x\right) = 0$ for all $x$. *(Hint: isolate $\sin\left(\cdots\right)$, then find all solutions.)*
+$\left(b\right)$ Solve $f\left(\theta\right) = 0$ for all $\theta$. *(Hint: isolate $\sin\left(\cdots\right)$, then find all solutions.)*
 
 </div>
 
@@ -1163,8 +1163,8 @@ $\left(b\right)$ Solve $f\left(x\right) = 0$ for all $x$. *(Hint: isolate $\sin\
 
 <center>**Ideas From Today**</center>
 
-+ $\sin\left(\right)$ and $\cos\left(\right)$ have period $2\pi$, amplitude $1$, domain all reals, range $\left[-1, 1\right]$. $\tan\left(\right)$ has period $\pi$ and vertical asymptotes at $x = \frac{\pi}{2} + \pi k$.
-+ For $A\cdot\text{trig}\!\left(b\left(x-h\right)\right)+k$: amplitude $= \left|A\right|$, period $= \frac{2\pi}{b}$ (or $\frac{\pi}{b}$ for tangent), phase shift $= h$, midline $y = k$.
++ $\sin\left(\right)$ and $\cos\left(\right)$ have period $2\pi$, amplitude $1$, domain all reals, range $\left[-1, 1\right]$. $\tan\left(\right)$ has period $\pi$ and vertical asymptotes at $\theta = \frac{\pi}{2} + \pi k$.
++ For $A\cdot\text{trig}\!\left(b\left(\theta-h\right)\right)+k$: amplitude $= \left|A\right|$, period $= \frac{2\pi}{b}$ (or $\frac{\pi}{b}$ for tangent), phase shift $= h$, midline $y = k$.
 + **Always factor out $b$ first** before reading the phase shift.
 + $\arcsin\left(\right)$, $\arccos\left(\right)$, $\arctan\left(\right)$ invert the trig functions on their restricted domains. Outputs are angles, not positional values.
 + Trig equations have infinitely many solutions. Obtain the general solution by adding $+2\pi k$ (for sine and cosine) or $+\pi k$ (for tangent) once you've applied the inverse trigonometric functions.

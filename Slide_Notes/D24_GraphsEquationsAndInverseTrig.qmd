@@ -585,7 +585,7 @@ ggplot() +
 
 <div style="font-size:17pt">
 
-**Try It! 1:** For $\displaystyle{f\left(x\right) = 5\cos\!\left(2x + 4\right) - \frac{1}{2}}$, identify the amplitude, period, phase shift, and vertical shift.
+**Try It! 1:** For $\displaystyle{f\left(x\right) = 5\sin\!\left(2x + 4\right) - \frac{1}{2}}$, identify the amplitude, period, phase shift, and vertical shift.
 
 *Remember:* Factor out $b$ from the argument before reading off the phase shift.
 
@@ -595,17 +595,20 @@ ggplot() +
 <br/>
 <br/>
 
-**Try It! 2:** A wave function of the form $f\left(x\right) = A\sin\!\left(b\left(x - h\right)\right) + k$ has:
+**Try It! 2:** A wave function of the form $f\left(x\right) = A\cos\!\left(b\left(x - h\right)\right) + k$ has:
 
 :::{.nonincremental}
 
 + Range $\left[-2, 8\right]$
 + Period $\pi$
++ No phase shift
 + Passes through the point $\left(0, -2\right)$
 
 :::
 
 Sketch the graph and write down the algebraic definition of $f$.
+
+**Try It! 3:** How would the solution to that last problem differ if the base function was sine instead of cosine? Is it still possible to construct the desired function?
 
 </div>
 
@@ -879,7 +882,7 @@ $$\arctan\!\left(-1\right) = \boxed{~\frac{-\pi}{4}~}$$
 
 <div style="font-size:17pt">
 
-**Try It! 3:** Evaluate each of the following inverse trigonometric functions.
+**Try It! 4:** Evaluate each of the following inverse trigonometric functions.
 
 <br/>
 
@@ -897,12 +900,12 @@ $$\left(d\right)~\cos^{-1}\!\left(0\right) \qquad \left(e\right)~\sin^{-1}\!\lef
 
 :::{.fragment}
 
-Trigonometric equations typically have **infinitely many solutions** because $\sin$, $\cos$, and $\tan$ are periodic. The general strategy is:
+Trigonometric equations typically have **infinitely many solutions** because sine, cosine, and tangent are periodic. The general strategy is:
 
 :::
 
 1. Isolate the trigonometric function.
-2. Use $\arcsin$, $\arccos$, or $\arctan$ to find the reference angle — this gives the principal solution.
+2. Use the arcsine, arccosine, or arctangent to find the reference angle, giving the principal solution.
 3. Use the unit circle to find **all** angles in $\left[0, 2\pi\right)$ where the equation holds.
 4. Write the **general solution** by adding integer multiples of the period.
 
@@ -1046,7 +1049,7 @@ There are two possible solution angles -- one in QIII and the other in QIV.
 
 :::{.fragment}
 
-The angle in QIV is $\displaystyle{\frac{-\pi}{3}}$ (since $\displaystyle{\sin\left(\frac{-\pi}{3}\right) = \frac{\sqrt{3}}{2}}$).
+The angle in QIV is $\displaystyle{\frac{-\pi}{3}}$ (since $\displaystyle{\sin\left(\frac{-\pi}{3}\right) = \frac{-\sqrt{3}}{2}}$).
 
 :::
 
@@ -1099,7 +1102,7 @@ The angle in QIII is $\displaystyle{\frac{-2\pi}{3}}$
 
 <div style="font-size:17pt">
 
-**Try It! 4:** Solve each of the following trigonometric equations. Give all solutions.
+**Try It! 5:** Solve each of the following trigonometric equations. Give all solutions.
 
 <br/>
 <br/>

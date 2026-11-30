@@ -129,7 +129,7 @@ p_sin + p_cos + p_tan
 
 :::{.fragment}
 
-| Feature | $\sin\!\left(x\right)$ | $\cos\!\left(x\right)$ |
+| Feature | $\sin\!\left(\theta\right)$ | $\cos\!\left(\theta\right)$ |
 |:--|:--|:--|
 | **Domain** | $\left(-\infty, \infty\right)$ | $\left(-\infty, \infty\right)$ |
 | **Range** | $\left[-1, 1\right]$ | $\left[-1, 1\right]$ |
@@ -141,7 +141,7 @@ p_sin + p_cos + p_tan
 
 :::{.fragment}
 
-**Tangent** behaves differently: $\tan\!\left(x\right) = \dfrac{\sin\!\left(x\right)}{\cos\!\left(x\right)}$, so it is undefined whenever $\cos\!\left(x\right) = 0$.
+**Tangent** behaves differently: $\tan\!\left(\theta\right) = \dfrac{\sin\!\left(\theta\right)}{\cos\!\left(\theta\right)}$, so it is undefined whenever $\cos\!\left(\theta\right) = 0$.
 
 :::
 
